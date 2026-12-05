@@ -59,7 +59,8 @@ The TV guide is the home screen:
 |---|---|
 | ▲ ▼ | Move between channels |
 | ◀ ▶ | Move through the shows. ◀ at the start of a row goes to the categories. |
-| **OK** | **Show on now:** watch full screen<br>**Earlier show (⟲):** watch it from the start (catch-up)<br>**Later show:** Remind / Record / Record every episode / Watch menu |
+| **OK** | **Show on now:** watch full screen<br>**Earlier show (⟲):** watch it from the start (catch-up)<br>**Later show:** Remind / Record / Record the series / Watch menu |
+| ⏪ ⏩ | Jump a whole day back or ahead in the guide |
 | **Hold OK** (or Menu) | Channel options (see section 5) |
 | **Back** | Jump back to *now* → go to the categories → press twice to exit |
 | **Hold Back** | Straight back to the channel you were last watching, full screen |
@@ -74,7 +75,7 @@ The channel that's playing has a **▶** on its logo and its name in your accent
 | Button | What it does |
 |---|---|
 | ▲ ▼ / CH+ CH− | Next or previous channel |
-| **OK** | Channel list |
+| **OK** | Mini guide (see below) |
 | **Hold OK** | Options: 🔊 audio track, 💬 subtitles / closed captions, 😴 sleep timer, stream info, record |
 | ◀ ▶ / Info | Now and next info bar |
 | **◀ twice** | Flip back to the previous channel — also when you picked the new one in the guide |
@@ -82,9 +83,26 @@ The channel that's playing has a **▶** on its logo and its name in your accent
 | ⏺ Record (or red button) | Record this channel now |
 | Menu / Guide | Back to the guide. With picture-in-picture on, the channel keeps playing in a corner. |
 
-While a channel loads, a card shows its logo, name and what's on, instead of a black screen.
+When you change channel, the last picture stays on screen, gently dimmed, and fades into the new channel instead of cutting to black.
 
 The info bar along the bottom shows the channel, the show, its time and how long is left, plus badges: **LIVE** (or **REWOUND** / **CATCH-UP**), the picture quality (**4K**, **FHD**, **HD**, **SD**), frame rate, sound (**5.1**, **7.1**, **STEREO**), **DOLBY** and **CC** when subtitles are on.
+
+### 📋 Mini guide
+
+Press **OK** while watching and a frosted-glass guide slides in from the left, with the channel you're watching in the middle, softly lit, and the time at the top.
+
+- Each channel shows what's on now with a progress line and how many minutes are left, what's on next, and **LIVE** / **NEW** tags.
+- Rest on a channel for a moment and a couple of lines about the show open out underneath it.
+- **OK** switches to that channel. **Hold OK** adds it to (or removes it from) ★ Favorites.
+- **▶** on a channel shows its next shows. OK on the one on now switches to it; OK on a later one gives **Remind me / Record / Record the series / Watch now**. **◀** goes back to the channel list.
+- **◀** or **Back** closes the mini guide.
+
+### 🎤 Voice & remote control
+
+- Say **"Hey Google, pause"**, **"resume"** or **"rewind"** while you watch live TV, catch-up, movies or episodes.
+- The ⏯ and ⏭ ⏮ buttons work on any remote that has them. On live TV, ⏭ ⏮ change channel.
+- The TV box's **Now Playing** shows the channel and show.
+- Playback pauses for a phone call or when headphones are unplugged (on phones and tablets), and carries on after the call.
 
 ### 🔊 Audio, 💬 subtitles & 😴 sleep timer
 
@@ -148,13 +166,23 @@ The guide remembers where you were in each category (channel and scroll position
 
 ## 7. 🎬 Movies & 📺 Series
 
-- The top of the screen shows a big picture of the title you're on, with its rating, year, runtime and plot.
-- Below are rows of posters you scroll sideways: **Continue watching**, your Trakt rows, **Recently added** (Movies) and one row per category. ▲▼ move between rows, ◀▶ along a row.
+- The top of the screen shows a big picture of the title you're on, with its rating, year, runtime and plot. Rest on a title for a few seconds and its **trailer** plays behind the details, with the sound fading in gently (when your provider includes one). **⚙ Settings → Playback → Trailers in Movies & Series** makes them silent or turns them off.
+- Below are rows of posters you scroll sideways: **Continue watching**, **My List**, your Trakt rows, **Recently added**, **Top rated** and one row per category. ▲▼ move between rows, ◀▶ along a row.
 - The list on the left jumps straight to any row. **Back** from the posters returns to the list.
-- Each title has its own page with a big backdrop, the rating ★, age rating, year, runtime, plot and cast, plus **▶ Play / Resume**, **Play from start** and **🎬 Trailer** (opens in the YouTube app, when the provider includes one).
-- **🔍 Search movies / series** at the top of the list finds any title. The results appear as the first row.
-- **★ Favourites:** hold **OK** on any poster to add it to your ★ Favourites row (hold OK again to remove it). Movies and Series each have their own, for each playlist.
-- **Continue watching** remembers where you stopped.
+- **Clean titles:** provider clutter like "EN | Movie (2023) 4K" is tidied to the real title, with the year and quality shown as tags. Titles without artwork get a designed poster with their name.
+- **One poster per title:** when your provider lists a movie or series several times (4K, HD, other languages), it shows once. Movies ask which version when you press Play; series have a **⇄ Version** button on their page.
+- Each title has its own page with a big backdrop, the rating ★, age rating, year, runtime, quality and language tags, plot and cast, plus **▶ Play / Resume**, **Play from start**, **🎬 Trailer**, **＋ My List**, and **More like this** for movies.
+
+### 🔍 Search
+
+- **🔍 Search** at the top of the list opens a full search screen. Results appear as you type, movies and series together, and it copes with punctuation and small typos ("spiderman", "batmn").
+- Your recent searches are listed, and there's **🎤 voice search**.
+
+### Sort, filter and My List
+
+- **⇅ Sort & filter:** Recently added, Top rated, Newest first or A to Z, plus a genre filter for Series.
+- **My List:** press **＋ My List** on a title's page, or hold **OK** on any poster. Movies and Series each have their own, for each playlist.
+- **Continue watching** remembers where you stopped. Hold **OK** on a card to remove it or mark it as watched.
 - **Series** play the next episode automatically.
 
 ### ✔ Trakt.tv
@@ -175,9 +203,11 @@ If you use [Trakt](https://trakt.tv), connect it under **⚙ Settings → Trakt.
 
 - **Record now:** press Record while watching, or hold OK in the guide → Record now.
 - **Record later:** OK on a later show → **⏺ Record**.
-- **Record every episode:** OK on a show → **⏺ Record every episode (series)**. New episodes are booked automatically as the guide fills in.
+- **Record the series:** OK on a show → **⏺ Record the series (new episodes)**. New episodes are booked automatically as the guide fills in. Repeats and episodes you already have are skipped, when your guide says which episodes are new or which episode it is.
+- **Series options:** **⚙ Settings → Recording → Series recordings**. For each show, choose **New episodes only** or every airing, and **Keep the latest** 1, 3, 5 or 10 recordings (older ones are deleted automatically), or stop recording it.
+- **Stream limit:** WillieVision knows how many streams your plan allows at once and warns you when a booking would clash. Clashes are marked **⚠ CLASH** in Recordings.
 - **Where recordings are saved:** a USB drive if plugged in, otherwise the box. They're **deleted if you uninstall the app**.
-- **⚙ Settings → Recordings:** watch or delete recordings.
+- **⚙ Settings → Recordings:** watch or delete recordings. A meter at the top shows how full the drive is, how much your recordings use, and roughly how many more hours fit.
 - **⚙ Settings → Recording:** start early or end late by a few minutes (good for sports), and manage series recordings.
 
 ---
@@ -190,13 +220,16 @@ Settings opens as a panel on the right, in sections: **Look**, **Channels & guid
 |---|---|
 | Recordings | Your recordings library |
 | Appearance | Style, colours, fonts, background and layout (see section 11) |
-| Playlists | Add, switch, **edit** (server, username, password) or remove playlists |
+| Playlists | Add, switch, **edit** (server, username, password) or remove playlists. Shows how many days your subscription has left. |
+| Account | Your subscription: when it ends, and how many streams are allowed and in use. You also get a heads-up a week before it ends. |
 | Manage channels | Show or hide channels and categories with tick boxes |
-| TV guide sources | Use a different guide, or **add extra guides** for channels the main one misses |
+| TV guide sources | Use a different guide, or **add extra guides** for channels the main one misses. **Times** moves a guide's shows by 30 minutes to 6 hours, for guides sent in the wrong time zone. |
+| Guide days | How many days ahead the guide shows: 1, 2, 3, 5 or 7 |
 | LIVE badge in the guide | **Sports & news only** (default): the red LIVE tag only marks games and newscasts that are on now. **Every show on now**, or **Off**. |
 | Match TV frame rate | Switches the TV to suit each show or movie for smoother motion. The screen blinks for a second when it switches. |
 | Pause & rewind live TV | Turn the 30-minute live buffer on or off |
 | Buffer size | Normal, Large or Extra large. Bigger means fewer stalls on a shaky connection, but a slower start. |
+| Trailers in Movies & Series | With sound, Silent or Off |
 | Backup WillieVision | Copy your whole setup to another box on your network, or save/restore a backup file |
 | Refresh playlist | Download the channel list, movies and series again from your provider (new channels, new titles). Your favourites, hidden channels and groups are kept. |
 | Update TV guide | Download the latest TV guide now |
@@ -250,8 +283,9 @@ WillieVision is made for TV boxes, but also works by touch:
 - **Login failed:** check the server address includes `http://` and the port (often `:8080` or `:80`), and that the username and password are exactly as your provider gave them.
 - **No TV guide:** wait a minute after first login. If it stays empty, ask your provider for an **XMLTV / EPG link** and add it in **⚙ Settings → TV guide sources**.
 - **Wrong listings on a channel:** hold OK on it → **📺 Fix the guide for this channel**.
+- **Every show in the guide is an hour (or more) out:** **⚙ Settings → TV guide sources → Times**, and move that guide's times.
 - **A channel won't play:** press ▲ then ▼ to retune. Some channels are simply down at the provider.
 - **Stuttering:** try **⚙ Settings → Buffer size → Large**, and use **▶ twice** to check the stream info.
 - **Black screen for a second when playback starts:** that's **Match TV frame rate** switching the TV. Turn it off in Settings if you prefer.
-- **Multi-view or recording stops the other stream:** your plan probably allows only 1 connection at a time.
+- **Multi-view or recording stops the other stream:** your plan probably allows only 1 connection at a time. **⚙ Settings → Account** shows how many your plan allows.
 - **Forgot the parental PIN:** clear WillieVision's data in the box's app settings. This also clears your logins and settings, so make a backup first.
