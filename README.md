@@ -76,14 +76,14 @@ The channel that's playing has a **▶** on its logo and its name in your accent
 |---|---|
 | ▲ ▼ / CH+ CH− | Next or previous channel |
 | **OK** | Mini guide (see below) |
-| **Hold OK** | Options: 🔊 audio track, 💬 subtitles / closed captions, 😴 sleep timer, stream info, record |
+| **Hold OK** | Options: 🔊 audio track, 💬 subtitles / closed captions, 😴 sleep timer, stream info, record, switch to another copy |
 | ◀ ▶ / Info | Now and next info bar |
 | **◀ twice** | Flip back to the previous channel — also when you picked the new one in the guide |
-| **▶ twice** | Stream info: resolution, frame rate, codec, bitrate, buffer and dropped frames |
+| **▶ twice** | Stream info: resolution, frame rate, codec, bitrate, buffer, dropped frames, and **Audio output**: whether Dolby / DTS sound is passed straight to your receiver or decoded by the box |
 | ⏺ Record (or red button) | Record this channel now |
 | Menu / Guide | Back to the guide. With picture-in-picture on, the channel keeps playing in a corner. |
 
-When you change channel, the last picture stays on screen, gently dimmed, and fades into the new channel instead of cutting to black.
+When you change channel, the last picture stays on screen, gently dimmed, and fades into the new channel instead of cutting to black. A show title too long for the info bar glides slowly across so you can read it whole.
 
 The info bar along the bottom shows the channel, the show, its time and how long is left, plus badges: **LIVE** (or **REWOUND** / **CATCH-UP**), the picture quality (**4K**, **FHD**, **HD**, **SD**), frame rate, sound (**5.1**, **7.1**, **STEREO**), **DOLBY** and **CC** when subtitles are on.
 
@@ -96,6 +96,22 @@ Press **OK** while watching and a frosted-glass guide slides in from the left, w
 - **OK** switches to that channel. **Hold OK** adds it to (or removes it from) ★ Favorites.
 - **▶** on a channel shows its next shows. OK on the one on now switches to it; OK on a later one gives **Remind me / Record / Record the series / Watch now**. **◀** goes back to the channel list.
 - **◀** or **Back** closes the mini guide.
+
+### ⇄ Backup streams
+
+Providers often list the same channel more than once (for example TSN 1 HD, TSN 1 FHD and TSN 1 4K). If the one you're watching won't play, keeps stalling or its picture freezes, WillieVision switches to another copy by itself (from the same provider first, then from your other playlist if you have one), tells you with a small note, and remembers it, so next time that channel opens straight on the copy that works (after a week it gives the listed one another try). **Hold OK → ⇄ Switch to another copy** lets you pick one yourself, for example a sharper or smoother one, and your pick sticks until you change it.
+
+### ⟲ Start over
+
+Tune in to a show that started a few minutes ago on a catch-up channel (⟲) and a small card at the top right offers **OK to watch from the start**. It fades away by itself if you'd rather stay live.
+
+### 🏒 Live scores
+
+During NHL, NFL, CFL, MLB, NBA and MLS games, the info bar shows the score and the period or inning, for example **EDM 2 – 3 WPG · 2nd 12:41**, with a soft pulse when the score changes. Games also show their score in the mini guide and in the guide's details. Streams usually run a little behind real time, so the score can be ahead of what you're seeing. Leagues the score service doesn't cover (like the AHL) show no score.
+
+### ❚❚ Paused screen
+
+After a minute paused, the frozen picture gives way to the show's artwork (or the channel's logo), its title and the time, slowly drifting. That's easier on the TV and nicer to look at. Any button brings the paused picture back, and ⏯ carries on playing. This works in movies and episodes too.
 
 ### 🎤 Voice & remote control
 
@@ -230,6 +246,10 @@ Settings opens as a panel on the right, in sections: **Look**, **Channels & guid
 | Pause & rewind live TV | Turn the 30-minute live buffer on or off |
 | Buffer size | Normal, Large or Extra large. Bigger means fewer stalls on a shaky connection, but a slower start. |
 | Trailers in Movies & Series | With sound, Silent or Off |
+| Backup streams | Switch to another copy of a channel when it won't play or keeps stalling (on unless you turn it off) |
+| Start over prompt | Offer the show on now from its start when you tune in late (catch-up channels) |
+| Live scores | The score in the info bar during games |
+| Paused screen | After 1, 3 or 5 minutes paused, or Off |
 | Backup WillieVision | Copy your whole setup to another box on your network, or save/restore a backup file |
 | Refresh playlist | Download the channel list, movies and series again from your provider (new channels, new titles). Your favourites, hidden channels and groups are kept. |
 | Update TV guide | Download the latest TV guide now |
@@ -246,7 +266,7 @@ Settings opens as a panel on the right, in sections: **Look**, **Channels & guid
 
 | Option | Choices |
 |---|---|
-| Style | Modern Glass, Clean Flat, WillieVision Retro, Midnight OLED, Neon Synthwave, Classic TiviMate, Cinema, Aurora / Ocean, Black & Gold, Silver & Black |
+| Style | Modern Glass, Clean Flat, WillieVision Retro, Midnight OLED, Neon Synthwave, Classic TiviMate, Cinema, Aurora / Ocean, Black & Gold, Silver & Black, Graphite Titanium, Deep Forest, Arctic Frost, Royal Amethyst, and for the seasons 🎄 Holiday Lights and 🎃 Harvest Night |
 | Accent colour | 10 presets, or **🎨 Any colour…** from 48 shades |
 | Guide size | Compact, Normal, Large |
 | Font | Inter (the WillieVision default), TV standard, Modern, Rounded, Bold Condensed, Retro, Sporty, Futuristic, Elegant, Fun |
@@ -284,8 +304,9 @@ WillieVision is made for TV boxes, but also works by touch:
 - **No TV guide:** wait a minute after first login. If it stays empty, ask your provider for an **XMLTV / EPG link** and add it in **⚙ Settings → TV guide sources**.
 - **Wrong listings on a channel:** hold OK on it → **📺 Fix the guide for this channel**.
 - **Every show in the guide is an hour (or more) out:** **⚙ Settings → TV guide sources → Times**, and move that guide's times.
-- **A channel won't play:** press ▲ then ▼ to retune. Some channels are simply down at the provider.
+- **A channel won't play:** WillieVision tries other copies of it by itself (Backup streams). Otherwise press ▲ then ▼ to retune; some channels are simply down at the provider.
 - **Stuttering:** try **⚙ Settings → Buffer size → Large**, and use **▶ twice** to check the stream info.
+- **No Dolby / surround on the receiver:** **▶ twice** shows the Audio output. If it says "Decoded", check the Shield's **Settings → Display & Sound → Advanced sound settings → Surround sound** (Auto, or allow your formats manually).
 - **Black screen for a second when playback starts:** that's **Match TV frame rate** switching the TV. Turn it off in Settings if you prefer.
 - **Multi-view or recording stops the other stream:** your plan probably allows only 1 connection at a time. **⚙ Settings → Account** shows how many your plan allows.
 - **Forgot the parental PIN:** clear WillieVision's data in the box's app settings. This also clears your logins and settings, so make a backup first.
