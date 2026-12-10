@@ -47,8 +47,10 @@ The TV guide is the home screen:
 - **Top right:** a live preview of the channel you last watched, with its quality, for example **1080p · 5.1**
 - **Left column:**
   - Quick buttons: 🎬 **Movies**, 📺 **Series**, 🔍 **Search**, ⚙ **Settings**
-  - Your **playlist name** button, to switch playlists in one press
-  - Your categories: 🏆 **My Games**, ★ **Favorites**, 🕘 **Recent**, your own 📁 groups, 📂 folders for all playlists, and your provider's groups
+  - Your **playlist name** button, to switch playlists in one press (only when you have one playlist)
+  - Your categories: ★ **Favorites**, 🏆 **My Games**, 🕘 **Recent**, your own 📁 groups, 📂 folders for all playlists, and your provider's groups
+  - **More than one playlist?** Under Favorites, My Games, Recent and your 📂 folders, each playlist gets its own section with its name, holding your 📁 groups for that playlist and then its categories. Press **OK** on the name to open or close it (a small dot marks the playlist you're on). **OK** on a category or group of your other playlist takes you straight there. Hold **OK** on a playlist name to open or close them all, or to manage your playlists.
+  - **★ Favorites** gathers your favourites from all your playlists in one list; channels from your other playlist play straight from it.
 - **Full-width guide:** once you're in the guide, the left column slides away so the guide fills the screen. Press **◀** at the start of a row (or **Back**) to bring it back.
 - **Recent:** hold OK on 🕘 **Recent** → **Clear recent channels** to start fresh.
 - **Guide grid:** channel logos and names down the side, shows across. A line with the current time marks *now*, and the guide moves along with the clock so it always opens on what's on now. Live sports and news are tagged **LIVE** (change this in Settings → LIVE badge in the guide).
@@ -103,7 +105,7 @@ Providers often list the same channel more than once (for example TSN 1 HD, TSN 
 
 ### ⟲ Start over
 
-Tune in to a show that started a few minutes ago on a catch-up channel (⟲) and a small card at the top right offers **OK to watch from the start**. It fades away by itself if you'd rather stay live.
+Turn it on in **⚙ Settings → Playback → Start over prompt** (3, 5, 10 or 15 seconds; it starts off). Then when you tune in to a show that started a few minutes ago on a catch-up channel (⟲), a small card at the top right offers **OK to watch from the start**, and fades away after the time you picked if you'd rather stay live. Any time, **Hold OK → ⟲ Watch from the beginning** does the same.
 
 ### 🏒 Live scores
 
@@ -153,7 +155,7 @@ On channels marked **⟲**, if your provider offers catch-up, choose an earlier 
 **Hold OK on a channel** for:
 
 - **★ Add to / remove from Favorites**
-- **↕ Move:** reorder Favorites. Use ▲▼ to move, then OK to drop.
+- **↕ Move:** reorder Favorites (across all your playlists). Use ▲▼ to move, then OK to drop.
 - **📁 Add to a group:** make your own groups like "Hockey" or "Kids". Hold OK on a group in the left column to rename, move or delete it.
 - **📂 Folders for all playlists:** in the same menu, choose **＋ New folder for all playlists**. Add channels to it from any of your playlists; the folder shows on every playlist, and each channel plays from its own playlist without switching. (Reminders and recording work on channels from the playlist you're on.)
 - **✎ Rename channel**, with an **Original name** button to undo
@@ -247,7 +249,7 @@ Settings opens as a panel on the right, in sections: **Look**, **Channels & guid
 | Buffer size | Normal, Large or Extra large. Bigger means fewer stalls on a shaky connection, but a slower start. |
 | Trailers in Movies & Series | With sound, Silent or Off |
 | Backup streams | Switch to another copy of a channel when it won't play or keeps stalling (on unless you turn it off) |
-| Start over prompt | Offer the show on now from its start when you tune in late (catch-up channels) |
+| Start over prompt | Offer the show on now from its start when you tune in late (catch-up channels): Off, or how long the prompt stays up (3, 5, 10 or 15 seconds) |
 | Live scores | The score in the info bar during games |
 | Paused screen | After 1, 3 or 5 minutes paused, or Off |
 | Backup WillieVision | Copy your whole setup to another box on your network, or save/restore a backup file |
@@ -266,7 +268,7 @@ Settings opens as a panel on the right, in sections: **Look**, **Channels & guid
 
 | Option | Choices |
 |---|---|
-| Style | Modern Glass, Clean Flat, WillieVision Retro, Midnight OLED, Neon Synthwave, Classic TiviMate, Cinema, Aurora / Ocean, Black & Gold, Silver & Black, Graphite Titanium, Deep Forest, Arctic Frost, Royal Amethyst, and for the seasons 🎄 Holiday Lights and 🎃 Harvest Night |
+| Style | Modern Glass, WillieVision Retro, Midnight OLED, Classic TiviMate, Cinema, Black & Gold, Silver & Black, Graphite Titanium, Deep Forest, Arctic Frost, Royal Amethyst, and for the seasons 🎄 Holiday Lights and 🎃 Harvest Night |
 | Accent colour | 10 presets, or **🎨 Any colour…** from 48 shades |
 | Guide size | Compact, Normal, Large |
 | Font | Inter (the WillieVision default), TV standard, Modern, Rounded, Bold Condensed, Retro, Sporty, Futuristic, Elegant, Fun |
