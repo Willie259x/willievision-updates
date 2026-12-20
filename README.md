@@ -50,7 +50,7 @@ The TV guide is the home screen:
   - Your **playlist name** button, to switch playlists in one press (only when you have one playlist)
   - Your categories: ★ **Favorites**, 🏆 **My Games**, 🕘 **Recent**, your own 📁 groups, 📂 folders for all playlists, and your provider's groups
   - **More than one playlist?** Under Favorites, My Games, Recent and your 📂 folders, each playlist gets its own section with its name, holding your 📁 groups for that playlist and then its categories. Press **OK** on the name to open or close it (a small dot marks the playlist you're on). **OK** on a category or group of your other playlist takes you straight there. Hold **OK** on a playlist name to open or close them all, or to manage your playlists.
-  - **★ Favorites** gathers your favourites from all your playlists in one list; channels from your other playlist play straight from it.
+  - **★ Favorites** gathers your favourites from all your playlists in one list; channels from your other playlist play straight from it. A small badge on each logo shows which playlist a channel comes from (the emoji in the playlist's name if it has one, otherwise its first letter). Folders that mix playlists get the badges too.
 - **Full-width guide:** once you're in the guide, the left column slides away so the guide fills the screen. Press **◀** at the start of a row (or **Back**) to bring it back.
 - **Recent:** hold OK on 🕘 **Recent** → **Clear recent channels** to start fresh.
 - **Guide grid:** channel logos and names down the side, shows across. A line with the current time marks *now*, and the guide moves along with the clock so it always opens on what's on now. Live sports and news are tagged **LIVE** (change this in Settings → LIVE badge in the guide).

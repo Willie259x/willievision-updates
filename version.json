@@ -1,7 +1,7 @@
 {
-    "versionCode": 48,
-    "versionName": "4.14",
+    "versionCode": 49,
+    "versionName": "4.14.1",
     "apk": "WillieVision.apk",
-    "sha256": "179a2175b610156cd9506ea28100d4307c98688e374d3c7cb734be52ce0e4d4c",
-    "notes": "Your playlists side by side: with more than one playlist, the left column shows Favorites and My Games first, then a section for each playlist that opens and closes with OK. OK on another playlist's category takes you straight to it\nFavorites from all your playlists in one list. Channels from your other playlist play straight from it, and \u2195 Move orders them all together. Hold OK on one of them to add or remove it\nStart over prompt: choose how long it stays up (3, 5, 10 or 15 seconds) or leave it off, in Settings > Playback. It starts off, and when on it appears a second after you tune in\nFixed: Trakt no longer asks you to sign in again after an update\nAppearance: WillieVision Retro has warmer 70s colours, and Modern Glass, Black & Gold and Cinema have richer backgrounds. Clean Flat, Neon Synthwave and Aurora / Ocean were retired (if you used one, you're now on Modern Glass)"
+    "sha256": "81d16ffe79bc640e0e5e5c4948ff2db42439222d3ac1c9543ba663b63890a57d",
+    "notes": "Your playlists side by side: with more than one playlist, the left column shows Favorites and My Games first, then a section for each playlist that opens and closes with OK, holding that playlist's groups and categories. OK on another playlist's category takes you straight to it\nFavorites from all your playlists in one list, with a small badge on each logo showing which playlist it plays from. \u2195 Move orders them all together; hold OK on one to add or remove it\nStart over prompt: choose how long it stays up (3, 5, 10 or 15 seconds) or leave it off, in Settings > Playback. It starts off, and when on it appears a second after you tune in\nAppearance: WillieVision Retro has warmer 70s colours, and Modern Glass, Black & Gold and Cinema have richer backgrounds. Clean Flat, Neon Synthwave and Aurora / Ocean were retired (if you used one, you're now on Modern Glass)\nFixed: Trakt no longer asks you to sign in again after an update\nFixed: a show's description no longer shows a line cut in half, and Manage channels no longer jumps to the channel list when you scroll down the categories"
 }
